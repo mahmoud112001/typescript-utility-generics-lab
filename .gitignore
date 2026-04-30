@@ -1,0 +1,17 @@
+# Dependency directories
+node_modules/
+
+# JavaScript output
+*.js
+*.js.map
+
+# TypeScript declaration files and maps
+*.d.ts
+*.d.ts.map
+
+# Logs
+npm-debug.log*
+
+# OS metadata
+.DS_Store
+Thumbs.db
